@@ -1,0 +1,1 @@
+curl -v -H 'Content-type: application/json' http://localhost:8001/api/v1/namespaces/default/pods/nginx-5c798fc77c-9bzm9/eviction -d @eviction.json

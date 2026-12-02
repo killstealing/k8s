@@ -1,0 +1,8 @@
+{
+    "apiVersion":"policy/v1",
+    "kind":"Eviction",
+    "metadata":{
+        "name":"nginx-5c798fc77c-9bzm9",
+        "namespace":"default"
+    }
+}
